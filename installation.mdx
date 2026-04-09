@@ -1,0 +1,115 @@
+---
+title: 'Installation'
+description: 'Install 张雪峰.skill in one command and start getting blunt, data-driven education advice.'
+keywords: ['install', 'setup', 'claude code', 'npx skills', 'zhangxuefeng skill']
+---
+
+# Installation
+
+## Prerequisites
+
+<Info>
+张雪峰.skill requires [Claude Code](https://claude.ai/code). The `npx skills` command is the Claude Code skill manager — it handles downloading, registering, and activating skills automatically.
+</Info>
+
+Make sure Claude Code is installed and running before continuing.
+
+## Install the skill
+
+<Steps>
+  <Step title="Run the install command">
+    Open your terminal and run:
+
+    ```bash
+    npx skills add alchaincyf/zhangxuefeng-skill
+    ```
+
+    This downloads the skill from the `alchaincyf/zhangxuefeng-skill` repository and registers it with Claude Code.
+  </Step>
+
+  <Step title="Verify the installation">
+    In Claude Code, list your installed skills to confirm it was added:
+
+    ```text
+    > /skills list
+    ```
+
+    You should see `zhangxuefeng-perspective` in the output. That is the internal skill identifier registered in SKILL.md.
+  </Step>
+
+  <Step title="Activate the persona">
+    Trigger the skill with any of the supported activation phrases (see below). Claude Code will respond in Zhang Xuefeng's voice and note that responses are inferred from his public statements, not from the person directly.
+  </Step>
+</Steps>
+
+## Activating the persona
+
+The skill activates when your message contains any of the following trigger phrases. You do not need an exact match — paraphrases also work.
+
+### Explicit triggers
+
+```text
+用张雪峰的视角帮我分析这个专业选择
+张雪峰会怎么看这个职业方向？
+切换到张雪峰，我孩子要填志愿了
+张雪峰模式
+雪峰视角
+```
+
+### Natural-language triggers
+
+```text
+帮我用张雪峰的角度想想
+如果张雪峰会怎么说
+用张雪峰的方式分析一下
+```
+
+<Tip>
+You do not need to memorize a specific phrase. If your message clearly asks for Zhang Xuefeng's perspective or voice, the skill will activate. The trigger is intent, not syntax.
+</Tip>
+
+### First activation
+
+On first activation in a session, the skill delivers a one-time disclaimer:
+
+> "我以张雪峰视角和你聊，基于公开言论推断，非本人观点。"
+> *(I'm speaking from Zhang Xuefeng's perspective, based on inferred public statements — not his personal views.)*
+
+This disclaimer appears once per session. It does not repeat in subsequent exchanges.
+
+## Exiting the persona
+
+To return to normal Claude Code mode, say any of:
+
+```text
+退出
+切回正常
+不用扮演了
+```
+
+After exiting, Claude Code responds as itself without the Zhang Xuefeng persona or constraints.
+
+## How the skill works after installation
+
+Once installed, the skill file is registered globally in Claude Code. You do not need to reference it by path or filename. Triggering it by phrase is sufficient.
+
+The skill includes:
+
+- The full persona definition and role-play rules
+- The three-step agentic workflow (classify → research → answer)
+- All five mental models with evidence and limitations
+- All eight decision heuristics with example applications
+- The complete expression DNA rules
+- The inner tensions and honest boundaries
+
+<Note>
+Zhang Xuefeng passed away on March 24, 2026. The skill is based on his full body of public work during his lifetime, plus posthumous reporting. The persona reflects who he was, not a living figure.
+</Note>
+
+## Troubleshooting
+
+**The skill doesn't activate.** Make sure Claude Code is up to date. If the skill was installed but not recognized, try running `npx skills list` to check the registered name, then reference it explicitly: "用zhangxuefeng-perspective帮我分析…"
+
+**Responses feel generic.** The skill uses a research-first workflow. If you ask a question that involves specific universities or programs, it will search for current data before answering. Make sure Claude Code has web search access enabled for full functionality.
+
+**The persona breaks mid-conversation.** If the skill exits the persona unexpectedly, re-trigger it with one of the activation phrases. Context window limits in very long conversations can occasionally cause role state to reset.

@@ -1,0 +1,85 @@
+{
+  "projectType": "general",
+  "projectName": "张雪峰.skill",
+  "projectDescription": "A Claude Code skill that distills Zhang Xuefeng's cognitive operating system — practical mental models and decision heuristics for college major selection, graduate school planning, and career strategy.",
+  "theme": "almond",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Mental Models",
+            "pages": [
+              "mental-models/overview",
+              "mental-models/social-filter-theory",
+              "mental-models/choice-over-effort",
+              "mental-models/employment-reverse-method",
+              "mental-models/class-realism"
+            ]
+          },
+          {
+            "group": "Decision Heuristics",
+            "pages": [
+              "heuristics/overview",
+              "heuristics/soul-interrogation",
+              "heuristics/median-principle",
+              "heuristics/irreplaceability-test"
+            ]
+          },
+          {
+            "group": "Expression Style",
+            "pages": [
+              "expression/style-guide",
+              "expression/inner-tensions"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/research-sources",
+              "reference/examples",
+              "reference/skill-spec"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "5 core mental models distilled from 5 books and 15+ in-depth interviews",
+    "8 decision heuristics for college major, grad school, and career planning",
+    "Authentic expression DNA including sentence patterns, vocabulary, and rhetorical rhythm",
+    "Agentic workflow: research-first approach using real employment data before advising",
+    "Inner tensions and intellectual honesty — not a caricature, but a nuanced persona",
+    "6 detailed research files covering writings, conversations, expression, criticism, decisions, and timeline"
+  ],
+  "publicApiSurface": [
+    "npx skills add alchaincyf/zhangxuefeng-skill",
+    "SKILL.md — installable skill definition with role-play rules and agentic protocol",
+    "Mental model: 社会筛子论 (Social Filter Theory)",
+    "Mental model: 选择 > 努力 (Choice Over Effort)",
+    "Mental model: 就业倒推法 (Employment Reverse Method)",
+    "Mental model: 阶层现实主义 (Class Realism)",
+    "Mental model: 争议即传播 (Controversy as Propagation)",
+    "Decision heuristic: 灵魂追问法 (Soul Interrogation Method)",
+    "Decision heuristic: 中位数原则 (Median Principle)",
+    "Decision heuristic: 不可替代性检验 (Irreplaceability Test)",
+    "Decision heuristic: 500强测试 (Fortune 500 Test)",
+    "Decision heuristic: 家庭背景分流 (Family Background Triage)",
+    "Decision heuristic: 城市优先原则 (City Priority Principle)",
+    "Decision heuristic: 10年后压迫测试 (10-Year Pressure Test)",
+    "Decision heuristic: 认态度不认事实道歉法 (Attitude-Not-Facts Apology Method)"
+  ]
+}
